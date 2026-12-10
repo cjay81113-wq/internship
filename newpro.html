@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to my Website<br> Presented by Chauhan Jay</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f1f5f9;
+    color: #222;
+    transition: 0.3s;
+}
+
+header {
+    background: #2563eb;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #1e293b;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+section {
+    margin-bottom: 35px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #0001;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 25px;
+    background: #dbeafe;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #bfdbfe;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}
+
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.dark {
+    background: #111827;
+    color: white;
+}
+
+.dark section {
+    background: #1f2937;
+    color: white;
+}
+
+.dark h2 {
+    color: #60a5fa;
+}
+
+.dark .card {
+    background: #374151;
+    color: white;
+}
+
+#result {
+    font-size: 20px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+@media(max-width:600px) {
+    nav {
+        gap: 15px;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Smart Website 🚀 Chauhan Jay</h1>
+    <p>Learn HTML, CSS & JavaScript</p>
+    <p id="clock"></p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#form">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<section id="home">
+    <h2>Welcome to My Website</h2>
+    <p>
+        This is my first complete website
+        using HTML CSS and JavaScript, underguidence <mark>bytesbizz technology.</mark>
+    </p>
+
+    <br>
+
+    <button onclick="welcome()">
+        Click Me
+    </button>
+
+    <button onclick="darkMode()">
+        Dark Mode
+    </button>
+
+    <p id="message"></p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+
+    <img
+      src="C:\Users\Kavad\OneDrive\Documents\Downloads\bytes\images.jpg"
+      alt="Sample image"
+      style="width:100%;border-radius:10px;"
+    >
+
+    <br><br>
+
+    <p>
+        HTML creates structure,
+        CSS creates design,
+        JavaScript adds functionality.
+    </p>
+
+    <ul>
+        <li>HTML Learning</li>
+        <li>CSS Designing</li>
+        <li>JavaScript Coding</li>
+        <li>Full Stack</li>
+        <li>Web Developed</li>
+    </ul>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Website Structure</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Website Design</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Website Function</p>
+        </div>
+
+         <div class="card">
+            <h3>JQuere</h3>
+            <p>java db</p>
+        </div>
+
+         <div class="card">
+            <h3>Full Stack</h3>
+            <p>Development</p>
+        </div>
+        
+         <div class="card">
+            <h3>BootStrap</h3>
+            <p>Website Design</p>
+        </div>
+    </div>
+</section>
+
+<!-- TABLE -->
+<section>
+    <h2>Student Details</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>Jay Chauhan</td>
+            <td>Html</td>
+            <td>99</td>
+        </tr>
+
+        <tr>
+            <td>Raj</td>
+            <td>CSS</td>
+            <td>85</td>
+        </tr>
+
+         <tr>
+            <td>Jay</td>
+            <td>Full Stack</td>
+            <td>99</td>
+        </tr>
+    </table>
+</section>
+
+<!-- FORM -->
+<section id="form">
+    <h2>Contact Form</h2>
+
+    <form onsubmit="submitForm(event)">
+
+        <label>Name:</label>
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter your name"
+          required
+        >
+
+        <label>Email:</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter email"
+          required
+        >
+
+        <label>Password:</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter password"
+          required
+        >
+
+        <label>Gender:</label>
+        <select id="gender">
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Message:</label>
+        <textarea
+          id="userMessage"
+          placeholder="Write something..."
+        ></textarea>
+
+        <label>
+            <input type="checkbox" required
+              style="width:auto;">
+            I agree to terms
+        </label>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="formResult"></p>
+</section>
+
+<!-- CALCULATOR -->
+<section>
+    <h2>Simple Calculator</h2>
+
+    <input type="number" id="num1"
+      placeholder="First Number">
+
+    <input type="number" id="num2"
+      placeholder="Second Number">
+
+    <button onclick="calculate('+')">+</button>
+    <button onclick="calculate('-')">-</button>
+    <button onclick="calculate('*')">×</button>
+    <button onclick="calculate('/')">÷</button>
+
+    <p id="result">Result: 0</p>
+</section>
+
+</div>
+
+<script>
+
+// Function
+function welcome() {
+    document.getElementById("message")
+    .innerHTML = "Welcome to My Website!";
+}
+
+// Dark Mode
+function darkMode() {
+    document.body.classList.toggle("dark");
+}
+
+// Live Clock
+function updateClock() {
+    let time = new Date();
+    document.getElementById("clock")
+    .innerHTML = time.toLocaleTimeString();
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+
+// Form Validation
+function submitForm(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+
+    document.getElementById("formResult")
+    .innerHTML = "Thank You " + name +
+    "! Your form has been submitted.";
+
+    console.log("Email:", email);
+}
+
+// Calculator
+function calculate(operator) {
+
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+
+    let answer;
+
+    if(operator === "+") {
+        answer = a + b;
+    }
+    else if(operator === "-") {
+        answer = a - b;
+    }
+    else if(operator === "*") {
+        answer = a * b;
+    }
+    else if(operator === "/") {
+        answer = b !== 0 ? a / b : "Cannot divide by zero";
+    }
+
+    document.getElementById("result")
+    .innerHTML = "Result: " + answer;
+}
+
+// Array and Loop
+function showFruits() {
+
+    let fruits = ["Apple", "Mango", "Banana", "Orange"];
+
+    let output = "";
+
+    for(let i = 0; i < fruits.length; i++) {
+        output += fruits[i] + "<br>";
+    }
+
+    document.getElementById("fruits")
+    .innerHTML = output;
+}
+
+</script>
+
+</body>
+</html>

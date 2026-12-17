@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jay Chauhan | Web Developer in the Making</title>
+  <meta name="description" content="Portfolio of Jay Chauhan, BCA intern learning HTML, CSS, JavaScript and the MERN stack with Bytesbizz Technology.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="#home">Jay<span>.dev</span></a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="nav" class="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#students">Students</a>
+    <a href="#contact">Contact</a>
+    <a href="#tools">Calculator</a>
+  </nav>
+
+  <button class="theme-btn" id="themeBtn" aria-label="Switch to dark mode">
+    <span id="themeIcon" aria-hidden="true">🌙</span>
+  </button>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hello">Hi, I'm Jay Chauhan</p>
+      <h1>I build websites that <span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span></h1>
+      <p class="lead">
+        BCA intern at <strong>Bytesbizz Technology</strong>, learning web development
+        through real projects. This is my first complete website, built with HTML, CSS and JavaScript.
+      </p>
+      <div class="actions">
+        <a class="btn" href="#contact">Say hello</a>
+        <a class="btn ghost" href="#skills">See my skills</a>
+      </div>
+    </div>
+
+    <div class="code-card" aria-label="Live demo">
+      <div class="code-bar">
+        <i></i><i></i><i></i>
+        <span>hello.js</span>
+      </div>
+      <pre><code><b>const</b> today = <em id="clock">--:--:--</em>;
+<b>function</b> welcome() {
+  <b>return</b> "Welcome!";
+}</code></pre>
+      <div class="code-out">
+        <button class="btn small" id="welcomeBtn">Run welcome()</button>
+        <p id="message" role="status">Press the button to run the function.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block" id="about">
+    <h2>About this site</h2>
+    <div class="about-grid">
+      <p>
+        Bytesbizz is a learning platform that offers BCA internships, both offline and online.
+        Under their guidance I built this site to practice the three core layers of the web.
+      </p>
+      <ul class="layers">
+        <li><strong>HTML</strong> gives the page its structure.</li>
+        <li><strong>CSS</strong> gives it design and layout.</li>
+        <li><strong>JavaScript</strong> makes it interactive.</li>
+        <li><strong>jQuery, Bootstrap and more</strong> come next.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="block" id="skills">
+    <h2>What I'm learning</h2>
+    <div class="skills" id="skillList">
+      <div class="skill" data-level="90"><label>HTML <b>90%</b></label><div class="bar"><div></div></div></div>
+      <div class="skill" data-level="80"><label>CSS <b>80%</b></label><div class="bar"><div></div></div></div>
+      <div class="skill" data-level="70"><label>JavaScript <b>70%</b></label><div class="bar"><div></div></div></div>
+      <div class="skill" data-level="45"><label>Bootstrap <b>45%</b></label><div class="bar"><div></div></div></div>
+      <div class="skill" data-level="35"><label>MERN stack <b>35%</b></label><div class="bar"><div></div></div></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="block" id="services">
+    <h2>What I can build</h2>
+    <div class="cards">
+      <article class="card"><h3>HTML</h3><p>Clean, meaningful page structure.</p></article>
+      <article class="card"><h3>CSS</h3><p>Responsive layouts and styling.</p></article>
+      <article class="card"><h3>JavaScript</h3><p>Forms, calculators and live features.</p></article>
+      <article class="card"><h3>jQuery</h3><p>Shorter code for DOM tasks.</p></article>
+      <article class="card"><h3>Bootstrap</h3><p>Fast, consistent UI components.</p></article>
+      <article class="card"><h3>Full Stack</h3><p>Front end and back end together.</p></article>
+    </div>
+  </section>
+
+  <!-- STUDENTS -->
+  <section class="block" id="students">
+    <h2>Student details</h2>
+    <label class="search-label" for="search">Search by name or course</label>
+    <input type="search" id="search" placeholder="Try &quot;css&quot; or &quot;jay&quot;">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Course</th><th>Marks</th></tr>
+        </thead>
+        <tbody id="studentBody"></tbody>
+      </table>
+    </div>
+    <p class="note" id="studentCount"></p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block" id="contact">
+    <h2>Contact me</h2>
+    <form id="contactForm" novalidate>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input type="text" id="name" placeholder="Enter your name" autocomplete="name" required>
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="field">
+        <label for="topic">I'm interested in</label>
+        <select id="topic">
+          <option>Web design</option>
+          <option>Learning together</option>
+          <option>Internship info</option>
+          <option>Something else</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="userMessage">Message</label>
+        <textarea id="userMessage" rows="4" placeholder="Write something..." required></textarea>
+        <small class="error" id="messageError"></small>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" id="terms">
+        <span>I agree to the terms</span>
+      </label>
+      <small class="error" id="termsError"></small>
+
+      <button class="btn" type="submit">Send message</button>
+    </form>
+    <p id="formResult" role="status"></p>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="block" id="tools">
+    <h2>Simple calculator</h2>
+    <div class="calc">
+      <input type="number" id="num1" placeholder="First number" aria-label="First number">
+      <input type="number" id="num2" placeholder="Second number" aria-label="Second number">
+      <div class="ops">
+        <button class="btn" data-op="+" aria-label="Add">+</button>
+        <button class="btn" data-op="-" aria-label="Subtract">−</button>
+        <button class="btn" data-op="*" aria-label="Multiply">×</button>
+        <button class="btn" data-op="/" aria-label="Divide">÷</button>
+        <button class="btn ghost" id="clearCalc">Clear</button>
+      </div>
+      <p id="result" role="status">Result: 0</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Built by Jay Chauhan with HTML, CSS and JavaScript.</p>
+  <p>Guided by Bytesbizz Technology.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

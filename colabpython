@@ -9,3 +9,9 @@ import pandas as pd
 data = { 'Name': ['Alice', 'Bob', 'Charlie'], 'Age': [25, 30, 35], 'City': ['New York', 'London', 'Tokyo'] } 
 df = pd.DataFrame(data) 
 print(df) 
+
+
+df.groupby('City')['Age'].mean() 
+df.groupby('City').agg({'Age': ['mean', 'max']}) 
+
+ merge() df1 = pd.DataFrame({ 'ID': [1, 2, 3], 'Name': ['Alice', 'Bob', 'Charlie'] }) df2 = pd.DataFrame({ 'ID': [1, 2, 4], 'Score': [90, 85, 70] }) merged = pd.merge(df1, df2, on='ID', how='inner') # inner, left, right, outer print(merged) 
